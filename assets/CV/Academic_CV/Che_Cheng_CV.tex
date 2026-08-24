@@ -1,0 +1,184 @@
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+% The MIT License (MIT)
+%
+% Copyright (c) 2021 Jitin Nair
+%
+% Permission is hereby granted, free of charge, to any person obtaining a copy
+% of this software and associated documentation files (the "Software"), to deal
+% in the Software without restriction, including without limitation the rights
+% to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+% copies of the Software, and to permit persons to whom the Software is
+% furnished to do so, subject to the following conditions:
+%
+% The above copyright notice and this permission notice shall be included in all
+% copies or substantial portions of the Software.
+%
+% THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+% IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+% FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+% AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+% LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+% OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+% THE SOFTWARE.
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+
+% !TEX program = pdflatex
+% Academic CV for Fall 2027 PhD outreach and applications.
+% Layout adapted from the autoCV/Jitin Nair template.
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{url}
+\usepackage{parskip}
+\RequirePackage{color}
+\RequirePackage{graphicx}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[scale=0.92]{geometry}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{titlesec}
+
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{6pt}{4pt}
+
+\usepackage[unicode,draft=false]{hyperref}
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+\hypersetup{
+  colorlinks,
+  breaklinks,
+  urlcolor=linkcolour,
+  linkcolor=linkcolour,
+  pdftitle={Che Cheng - Curriculum Vitae},
+  pdfauthor={Che Cheng}
+}
+
+\newenvironment{joblong}[2]
+  {
+  \begin{tabularx}{\linewidth}{@{}L r@{}}
+  \textbf{#1} & #2 \\[3.25pt]
+  \end{tabularx}
+  \begin{minipage}[t]{\linewidth}
+  \begin{itemize}[nosep,after=\strut,leftmargin=1em,itemsep=2pt,label=--]
+  }
+  {
+  \end{itemize}
+  \end{minipage}
+  }
+
+\begin{document}
+
+\emergencystretch=2em
+\pagestyle{empty}
+
+% Identity
+\begin{tabularx}{\linewidth}{@{} C @{}}
+\Huge{Che Cheng} \\[7.5pt]
+M.Phil. Student, CUHK-Shenzhen \ $|$ \ Fall 2027 PhD Applicant \\[3pt]
+\href{https://checheng117.github.io}{checheng117.github.io} \ $|$ \
+\href{mailto:checheng117@outlook.com}{checheng117@outlook.com} \\
+\end{tabularx}
+
+\section{Research Interests}
+Physical AI, embodied intelligence, robot learning, interactive world models, multimodal and 3D perception, and reliable decision-making under partial observability. I study how agents build structured representations of hidden physical state, update them through interaction, and use them for prediction and action across tasks and embodiments.
+
+\section{Education}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+2025--2027 & \textbf{The Chinese University of Hong Kong, Shenzhen} \hfill Expected 2027 \\
+& M.Phil. in Computer and Information Engineering; GPA: 3.522/4.000 \\
+& Advisor: Prof. Fangxun Zhong \\[4pt]
+2021--2025 & \textbf{Dalian Maritime University} \\
+& B.Mgt. in Big Data Management and Application; B.Eng. (Minor) in Software Engineering \\
+\end{tabularx}
+
+\section{Research Manuscripts}
+{\small
+\begin{enumerate}[leftmargin=1.35em,itemsep=2pt,topsep=0pt,parsep=0pt]
+\item \textbf{Che Cheng}, Shaoming Li, Yi Zhu, and Fangxun Zhong. ``MARS: Explicit Intermediate Anchors for Diagnosable Surgical Vision--Language Grounding.'' \textit{Under review}, 2026.
+\item \textbf{Che Cheng}, Hongrong Yang, Junfeng Zou, Yi Zhu, and Fangxun Zhong. ``When Recall Is Not Enough: The Recovery--Selection Gap in 3D Grounding.'' \textit{Under review}, 2026.
+\item \textbf{Che Cheng}, Junfeng Zou, Hongrong Yang, Yi Zhu, and Fangxun Zhong. ``From Scores to Alarms: PACE-Eval for Budgeted Procedural Anticipation.'' \textit{Under review}, 2026.
+\item Shaoming Li, Shaojie Li, \textbf{Che Cheng}, and Fangxun Zhong. ``Fail-Closed Validity Contracts for Reliable Robot-Learning Evaluation.'' \textit{Under review}, 2026.
+\end{enumerate}
+}
+
+\section{Selected Research Projects}
+\small
+
+\begin{joblong}{COVIS: Persistent Physical Belief under Partial Observability}{\textit{Ongoing M.Phil. Research}}
+\item Developing a predict--update, multi-hypothesis physical-belief model for partially observable tool--surface interaction, separating action-conditioned physical transitions from view-conditioned observation updates.
+\item Designed matched intervention bundles covering contact, gap, hidden-state persistence and release, viewpoint changes, and alternative actions. Force/torque sensing and calibrated side-view geometry are privileged references for evaluation, while deployment uses vision, robot state, and action history.
+\item Implemented the current prototype and controlled synthetic mechanism tests. Multi-seed ablations and small-scale real-robot validation remain ongoing; the project does not yet claim general cross-camera or cross-embodiment physical reasoning.
+\end{joblong}
+
+\begin{joblong}{MARS: Diagnosable Surgical Vision--Language Grounding}{}
+\item Addressed the diagnosability problem by designing a typed, replaceable intermediate interface and controlled producer/readout interventions that separate proposal failure from spatial readout failure; I designed the method and its controls.
+\item On 500 contacts, JointBind@5 rose from \textbf{6.8\% to 68.0\%}; image-derived geometry reached \textbf{79.4\%} with \textbf{2.415 mm} median LAT error. These are image-space grounding results, not calibrated 3D localization or robot control.
+\end{joblong}
+
+\begin{joblong}{Absorb3D: Relation-Aware Selection in Recovered 3D Pools}{}
+\item Formalized the recovery--selection gap and designed a pool-aware, query-conditioned graph matcher with directed geometry and source descriptors; controlled comparisons matched the candidate inventory, inputs, training exposure, optimization, seeds, and parameter count.
+\item Improved ScanRefer Acc@0.5 from \textbf{0.303 to 0.383} and Multi3DRefer F1@0.5 from \textbf{0.348 to 0.410}. The strongest gains came from single-target queries; multi-target ranking and cardinality remain open.
+\end{joblong}
+
+\newpage
+\begin{tabularx}{\linewidth}{@{}X r@{}}
+\small Che Cheng & \small Curriculum Vitae $|$ Page 2 of 2 \\
+\end{tabularx}
+\vspace{-12pt}
+\section{Selected Research Projects (continued)}
+\small
+
+\begin{joblong}{PACE-Eval: From Continuous Scores to Operational Alarms}{}
+\item Showed why continuous anticipation scores do not uniquely determine operational alarms and introduced a prefix-causal score-to-alarm evaluation contract specifying firing policy, one-to-one matching, cooldown, useful lead time, and source-split calibration.
+\item Re-arming improved sensitivity across two center transfers at all five alarm budgets, including nominal-1 gains of \textbf{+0.145 and +0.060}, but reversed at fixed thresholds and was negative on Cataract-101 at nominal-1. Benefits depend on policy and calibration rather than holding universally.
+\end{joblong}
+
+\section{Multimodal \& Embodied AI Systems}
+\small
+
+\begin{joblong}{EmbodiedSceneAgent}{\href{https://github.com/checheng117/EmbodiedSceneAgent}{Code}}
+\item Built a closed-loop embodied agent with structured scene memory linking planning, execution, verification, and replanning under changing observations.
+\item Implemented structured plan contracts, semantic acceptance filters, repeated-no-effect guards, and LoRA tuning of Qwen2.5-VL-3B; on 73 proxy cases, improved tool-use accuracy from \textbf{8.2\% to 21.9\%}, target matching from \textbf{32.9\% to 47.9\%}, and the strict task proxy from \textbf{6.8\% to 20.5\%}. These are proxy metrics, not official environment success rates.
+\end{joblong}
+
+\begin{joblong}{Task-Aware Adaptation for Text-Rich Multimodal Reasoning}{\href{https://github.com/however-yang/TextRich-Reasoning-MLLM}{Code}}
+\item Addressed heterogeneous answer formats and metrics in document and chart QA by implementing the Qwen3-VL-8B adaptation stack: DoRA supervised tuning, task-conditioned adapters, and task-stratified GRPO; ran training, validated checkpoints, and packaged the reproducible workflow.
+\item Raised the fixed-seed in-domain average from \textbf{0.1019 to 0.8535}, with \textbf{0.9190} DocVQA ANLS and \textbf{0.7682} ChartQA exact match. The $N=8$ Best-of-N result is a gold-reference validation-time oracle upper bound, not a deployable verifier.
+\end{joblong}
+
+\section{Teaching Experience}
+\vspace{-2pt}
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{12pt}}r@{}}
+\textbf{Teaching Assistant, AIR5058 Embodied Artificial Intelligence} & Fall 2026 \\
+\textbf{Teaching Assistant, CSC1006 AI for Science and Engineering} & Spring 2026 \\
+\end{tabularx}
+
+\section{Industry Experience}
+\vspace{-2pt}
+\begin{tabularx}{\linewidth}{@{}X r@{}}
+\textbf{ZTO Express Co., Ltd.} & Jun 2023--Sep 2023 \\
+\end{tabularx}
+\vspace{-1pt}
+{\small Conducted an on-site operational study and analyzed \textbf{10,000+ sorter records} using clustering, forecasting, and scheduling analysis. Developed a dynamic chute-allocation scheme associated with a reported \textbf{23\% sorting-efficiency gain}, deployed at ZTO's Chongqing sorting center.\par}
+
+\section{Honors \& Awards}
+\begin{itemize}[nosep,leftmargin=1em,itemsep=2pt,label=--]
+\item Second Prize, China Undergraduate Mathematical Contest in Modeling (CUMCM) -- \textbf{Top 2\%}, 2023.
+\item Silver Award, ``Internet+'' Innovation and Entrepreneurship Competition (Liaoning Division) -- \textbf{Top 5\%}, 2023.
+\item Outstanding Graduate of Dalian City -- \textbf{Top 3\%}, 2025.
+\item Outstanding Student Scholarship, Dalian Maritime University -- 2023, 2024.
+\item Comprehensive Excellence Scholarship, Dalian Maritime University -- 2023, 2024.
+\item Outstanding Student Leader and Merit Student, Dalian Maritime University.
+\end{itemize}
+
+\section{Skills}
+\small
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+\textbf{Research} & Physical belief and structured world models, multimodal grounding, 3D scene reasoning, temporal modeling, uncertainty, calibration, and reliable evaluation.\\
+\textbf{Robotics} & RGB-D and stereo geometry, robot state and action interfaces, bimanual systems, RCM constraints, force/torque sensing, ROS 2, and real-time integration.\\
+\textbf{Engineering} & Python, PyTorch, Transformers, PEFT and GRPO training, Linux, controlled ablations, statistical evaluation, and reproducible pipelines.\\
+\end{tabularx}
+
+\end{document}

@@ -4,3 +4,6 @@
 *.log
 *.out
 *.synctex.gz
+Academic_CV/build/
+Academic_CV/tmp/
+.DS_Store

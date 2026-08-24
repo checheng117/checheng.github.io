@@ -4,18 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Che Cheng | Homepage</title>
-  <meta name="description" content="Personal homepage of Che Cheng, MPhil student at CUHK-Shenzhen, working on embodied AI, multimodal learning, 3D vision, and robot perception.">
+  <meta name="description" content="Personal homepage of Che Cheng, an MPhil student at CUHK-Shenzhen working on Physical AI, embodied intelligence, robot learning, interactive world models, multimodal learning, and 3D perception.">
   <meta name="author" content="Che Cheng">
   <link rel="canonical" href="https://checheng117.github.io/">
   <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
   <meta property="og:title" content="Che Cheng | Homepage">
-  <meta property="og:description" content="Personal homepage of Che Cheng, MPhil student at CUHK-Shenzhen, working on embodied AI, multimodal learning, 3D vision, and robot perception.">
+  <meta property="og:description" content="Personal homepage of Che Cheng, an MPhil student at CUHK-Shenzhen working on Physical AI, embodied intelligence, robot learning, interactive world models, multimodal learning, and 3D perception.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://checheng117.github.io/">
   <meta property="og:site_name" content="Che Cheng">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Che Cheng | Homepage">
-  <meta name="twitter:description" content="Personal homepage of Che Cheng, MPhil student at CUHK-Shenzhen, working on embodied AI, multimodal learning, 3D vision, and robot perception.">
+  <meta name="twitter:description" content="Personal homepage of Che Cheng, an MPhil student at CUHK-Shenzhen working on Physical AI, embodied intelligence, robot learning, interactive world models, multimodal learning, and 3D perception.">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -488,6 +488,70 @@
       font-weight: 650;
     }
 
+    .cv-panel {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 18px 20px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--subtle);
+    }
+
+    .cv-panel p {
+      max-width: 650px;
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .cv-actions {
+      display: flex;
+      flex: 0 0 auto;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .cv-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 36px;
+      padding: 0 13px;
+      border: 1px solid var(--accent);
+      border-radius: 6px;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .cv-button:hover {
+      border-color: var(--accent-dark);
+      background: var(--accent-dark);
+      color: #ffffff;
+    }
+
+    .cv-button.secondary {
+      border-color: #bfdbfe;
+      background: #ffffff;
+      color: var(--accent);
+    }
+
+    .cv-button.secondary:hover {
+      border-color: #93c5fd;
+      background: #f8fbff;
+      color: var(--accent-dark);
+    }
+
+    .cv-button:focus-visible {
+      outline: 3px solid #93c5fd;
+      outline-offset: 2px;
+    }
+
     .card-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -852,6 +916,13 @@
       .simple-project-teaser {
         width: min(100%, 400px);
       }
+
+      .cv-panel {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 14px;
+        padding: 16px;
+      }
     }
   </style>
 </head>
@@ -862,6 +933,7 @@
       <ul class="menu" id="menu">
         <li><a href="#about" class="menu-link">About</a></li>
         <li><a href="#research" class="menu-link">Research</a></li>
+        <li><a href="#cv" class="menu-link">CV</a></li>
         <li><a href="#projects" class="menu-link">Projects</a></li>
         <li><a href="#teaching" class="menu-link">Teaching</a></li>
         <li><a href="#education" class="menu-link">Education</a></li>
@@ -882,7 +954,7 @@
         CUHK-Shenzhen
       </div>
       <div class="sidebar-research">
-        Embodied AI, 3D Vision,<br>
+        Physical AI, Embodied Intelligence,<br>
         and Multimodal Learning
       </div>
       <div class="sidebar-tagline">PhD applicant for Fall 2027</div>
@@ -903,6 +975,10 @@
       </div>
 
       <div class="sidebar-links" aria-label="Sidebar links">
+        <a class="sidebar-link" href="assets/CV/Che_Cheng_CV.pdf" target="_blank" rel="noopener noreferrer" aria-label="View CV">
+          <img src="assets/icons/cv.svg" alt="CV document icon">
+          <span>CV</span>
+        </a>
         <a class="sidebar-link" href="https://github.com/checheng117" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
           <img src="assets/icons/github.svg" alt="GitHub icon">
           <span>GitHub</span>
@@ -920,8 +996,8 @@
           <h2>About</h2>
           <div class="about-text">
             <p>I am an MPhil student in Computer and Information Engineering at <a href="https://sse.cuhk.edu.cn/en/" target="_blank" rel="noopener noreferrer">The Chinese University of Hong Kong, Shenzhen</a>, advised by <a href="https://fxzhong.github.io/" target="_blank" rel="noopener noreferrer">Prof. Fangxun Zhong</a> at <a href="https://sites.google.com/view/ihearlabcuhksz/" target="_blank" rel="noopener noreferrer">iHEAR Lab</a>.</p>
-            <p>My research interests lie in embodied AI, multimodal learning, and 3D vision. I study how agents can ground language in visual and geometric observations, reason about interactions over time, and form structured representations for reliable decision-making.</p>
-            <p>My current work uses surgical and robotic scenes as challenging testbeds for fine-grained grounding, occlusion, uncertainty, and temporal interaction. Looking ahead, I am interested in general-purpose Physical AI, particularly world models and embodied foundation models for robot perception, prediction, and action.</p>
+            <p>My research focuses on Physical AI and embodied intelligence, with interests spanning robot learning, interactive world models, multimodal and 3D perception, and reliable evaluation. I study how agents build structured representations of physical environments, reason under partial observability, and use interaction to improve prediction and action.</p>
+            <p>My current projects use surgical scenes, tool–surface interaction, and general 3D and embodied benchmarks as precision-sensitive testbeds. My long-term goal is to develop general-purpose learning systems that transfer across tasks, environments, and robot embodiments.</p>
             <p>I am seeking PhD opportunities for Fall 2027.</p>
           </div>
         </section>
@@ -929,7 +1005,7 @@
         <section id="news">
           <h2>News</h2>
           <ul class="news-list">
-            <li><span class="news-date">Jul 2026:</span> Appointed as a Leading Teaching Assistant for AIR5058: Embodied Artificial Intelligence, AY2026–2027, Term 1.</li>
+            <li><span class="news-date">Jul 2026:</span> Appointed as a Teaching Assistant for AIR5058: Embodied Artificial Intelligence, AY2026–2027, Term 1.</li>
             <li><span class="news-date">Dec 2025:</span> Served as a Teaching Assistant for CSC1006: Artificial Intelligence for Science and Engineering, AY2025–2026, Term 2.</li>
             <li><span class="news-date">Aug 2025:</span> Joined Prof. Fangxun Zhong's iHEAR Lab and began my MPhil research in embodied intelligence, multimodal learning, and 3D vision.</li>
           </ul>
@@ -941,8 +1017,17 @@
             <article class="publication-item">
               <div class="publication-year">2026</div>
               <div>
+                <div class="publication-title">COVIS — Persistent Physical Belief under Partial Observability</div>
+                <div class="publication-status">Ongoing M.Phil. research</div>
+                <div class="publication-desc">COVIS studies how an embodied agent can maintain a calibrated, multi-hypothesis belief over hidden physical interaction state from vision, robot state, and action history. It factorizes action-conditioned physical transitions from view-conditioned evidence and evaluates belief updates through controlled interventions, while force/torque sensing and side-view geometry remain privileged references for validation.</div>
+              </div>
+            </article>
+
+            <article class="publication-item">
+              <div class="publication-year">2026</div>
+              <div>
                 <div class="publication-title">MARS — Diagnosable Vision-Language Grounding</div>
-                <div class="publication-status">Research manuscript</div>
+                <div class="publication-status">Manuscript under review</div>
                 <div class="publication-desc">MARS develops an explicit intermediate interface between vision-language proposals and precise spatial grounding. By exposing semantic intent, proposal support, image-aligned evidence, and spatial readout as separate states, it makes proposal and localization failures independently testable. The study uses surgical image-space grounding as a precision-sensitive testbed.</div>
               </div>
             </article>
@@ -951,7 +1036,7 @@
               <div class="publication-year">2026</div>
               <div>
                 <div class="publication-title">Absorb3D — Recovery and Selection in 3D Grounding</div>
-                <div class="publication-status">Research manuscript</div>
+                <div class="publication-status">Manuscript under review</div>
                 <div class="publication-desc">This work studies why recovering additional candidates can improve recall without improving final grounding accuracy. Absorb3D addresses the resulting recovery-selection gap by scoring candidates relative to the alternatives introduced alongside them.</div>
               </div>
             </article>
@@ -960,10 +1045,21 @@
               <div class="publication-year">2026</div>
               <div>
                 <div class="publication-title">PACE-Eval — Budgeted Procedural Anticipation</div>
-                <div class="publication-status">Research manuscript</div>
+                <div class="publication-status">Manuscript under review</div>
                 <div class="publication-desc">PACE-Eval studies how continuous anticipation scores are converted into discrete alarms under explicit timing, matching, cooldown, and false-alarm constraints. It treats the score-to-alarm policy and its calibration as part of the evaluated anticipation system.</div>
               </div>
             </article>
+          </div>
+        </section>
+
+        <section id="cv">
+          <h2>Curriculum Vitae</h2>
+          <div class="cv-panel">
+            <p>A two-page academic CV covering my research, education, teaching, selected projects, industry experience, and honors.</p>
+            <div class="cv-actions" aria-label="Curriculum vitae actions">
+              <a class="cv-button" href="assets/CV/Che_Cheng_CV.pdf" target="_blank" rel="noopener noreferrer">View CV</a>
+              <a class="cv-button secondary" href="assets/CV/Che_Cheng_CV.pdf" download="Che_Cheng_CV.pdf">Download PDF</a>
+            </div>
           </div>
         </section>
 
@@ -972,14 +1068,13 @@
           <div class="simple-project-list">
             <article class="simple-project-item">
               <figure class="simple-project-teaser">
-                <img src="assets/projects/textrich-reasoning-mllm-pipeline.gif" alt="Animated task-aware adaptation pipeline with DoRA, Text-Rich Adapter, task-stratified GRPO, and validation-time oracle Best-of-N analysis" loading="lazy">
+                <img src="assets/projects/embodied-senseagent-pipeline.gif" alt="Animated EmbodiedSceneAgent pipeline teaser highlighting the re-consideration planner loop" loading="lazy">
               </figure>
               <div class="simple-project-copy">
-                <div class="simple-project-title">TextRich-Reasoning-MLLM</div>
-                <div class="simple-project-desc">A staged framework for text-rich multimodal reasoning with Qwen3-VL-8B-Instruct, combining DoRA SFT, a task-aware Text-Rich Adapter, task-stratified GRPO, and validation-time oracle Best-of-N analysis.</div>
+                <div class="simple-project-title">EmbodiedSceneAgent</div>
+                <div class="simple-project-desc">A prototype embodied agent with structured scene memory, planning, execution verification, and replanning under changing observations.</div>
                 <div class="inline-links">
-                  <a class="inline-link" href="https://github.com/however-yang/TextRich-Reasoning-MLLM" target="_blank" rel="noopener noreferrer">Code</a>
-                  <a class="inline-link" href="https://github.com/however-yang/TextRich-Reasoning-MLLM/blob/main/NLP_final.pdf" target="_blank" rel="noopener noreferrer">Report</a>
+                  <a class="inline-link" href="https://github.com/checheng117/EmbodiedSceneAgent" target="_blank" rel="noopener noreferrer">Code</a>
                 </div>
               </div>
             </article>
@@ -999,24 +1094,15 @@
 
             <article class="simple-project-item">
               <figure class="simple-project-teaser">
-                <img src="assets/projects/embodied-senseagent-pipeline.gif" alt="Animated EmbodiedSceneAgent pipeline teaser highlighting the re-consideration planner loop" loading="lazy">
+                <img src="assets/projects/textrich-reasoning-mllm-pipeline.gif" alt="Animated task-aware adaptation pipeline with DoRA, Text-Rich Adapter, task-stratified GRPO, and validation-time oracle Best-of-N analysis" loading="lazy">
               </figure>
               <div class="simple-project-copy">
-                <div class="simple-project-title">EmbodiedSceneAgent</div>
-                <div class="simple-project-desc">A prototype embodied agent with structured scene memory, planning, execution verification, and replanning under changing observations.</div>
+                <div class="simple-project-title">TextRich-Reasoning-MLLM</div>
+                <div class="simple-project-desc">A staged framework for text-rich multimodal reasoning with Qwen3-VL-8B-Instruct, combining DoRA SFT, a task-aware Text-Rich Adapter, task-stratified GRPO, and validation-time oracle Best-of-N analysis.</div>
                 <div class="inline-links">
-                  <a class="inline-link" href="https://github.com/checheng117/EmbodiedSceneAgent" target="_blank" rel="noopener noreferrer">Code</a>
+                  <a class="inline-link" href="https://github.com/however-yang/TextRich-Reasoning-MLLM" target="_blank" rel="noopener noreferrer">Code</a>
+                  <a class="inline-link" href="https://github.com/however-yang/TextRich-Reasoning-MLLM/blob/main/NLP_final.pdf" target="_blank" rel="noopener noreferrer">Report</a>
                 </div>
-              </div>
-            </article>
-
-            <article class="simple-project-item">
-              <figure class="simple-project-teaser">
-                <img src="assets/projects/safety-distance-recognition.gif" alt="Safety-distance recognition during robotic tool–tissue interaction" loading="lazy">
-              </figure>
-              <div class="simple-project-copy">
-                <div class="simple-project-title">Safety distance recognition upon tool-tissue interaction in robotic minimally invasive surgery</div>
-                <div class="simple-project-desc">A study of safety-distance recognition during tool–tissue interaction in robotic minimally invasive surgery.</div>
               </div>
             </article>
           </div>
@@ -1026,7 +1112,7 @@
           <h2>Teaching &amp; Experience</h2>
           <h3 class="subsection-title">Teaching</h3>
           <div class="list-item">
-            <div class="list-item-title">Leading Teaching Assistant</div>
+            <div class="list-item-title">Teaching Assistant</div>
             <div class="list-item-meta">AIR5058: Embodied Artificial Intelligence</div>
             <div class="list-item-desc">The Chinese University of Hong Kong, Shenzhen · AY2026–2027, Term 1</div>
           </div>
@@ -1075,7 +1161,7 @@
             <li>Outstanding Graduate of Dalian City · Top 3% · 2025</li>
             <li>Outstanding Student Scholarship, Dalian Maritime University · 2023, 2024</li>
             <li>Comprehensive Excellence Scholarship, Dalian Maritime University · 2023, 2024</li>
-            <li>Outstanding Student Leader / Merit Student / Outstanding League Member, Dalian Maritime University</li>
+            <li>Outstanding Student Leader and Merit Student, Dalian Maritime University</li>
           </ul>
         </section>
       </main>
