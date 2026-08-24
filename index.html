@@ -488,70 +488,6 @@
       font-weight: 650;
     }
 
-    .cv-panel {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      padding: 18px 20px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: var(--subtle);
-    }
-
-    .cv-panel p {
-      max-width: 650px;
-      margin: 0;
-      font-size: 14px;
-      line-height: 1.7;
-    }
-
-    .cv-actions {
-      display: flex;
-      flex: 0 0 auto;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .cv-button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 36px;
-      padding: 0 13px;
-      border: 1px solid var(--accent);
-      border-radius: 6px;
-      background: var(--accent);
-      color: #ffffff;
-      font-size: 13px;
-      font-weight: 700;
-      line-height: 1;
-      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
-    }
-
-    .cv-button:hover {
-      border-color: var(--accent-dark);
-      background: var(--accent-dark);
-      color: #ffffff;
-    }
-
-    .cv-button.secondary {
-      border-color: #bfdbfe;
-      background: #ffffff;
-      color: var(--accent);
-    }
-
-    .cv-button.secondary:hover {
-      border-color: #93c5fd;
-      background: #f8fbff;
-      color: var(--accent-dark);
-    }
-
-    .cv-button:focus-visible {
-      outline: 3px solid #93c5fd;
-      outline-offset: 2px;
-    }
-
     .card-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -917,12 +853,6 @@
         width: min(100%, 400px);
       }
 
-      .cv-panel {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 14px;
-        padding: 16px;
-      }
     }
   </style>
 </head>
@@ -933,10 +863,10 @@
       <ul class="menu" id="menu">
         <li><a href="#about" class="menu-link">About</a></li>
         <li><a href="#research" class="menu-link">Research</a></li>
-        <li><a href="#cv" class="menu-link">CV</a></li>
         <li><a href="#projects" class="menu-link">Projects</a></li>
         <li><a href="#teaching" class="menu-link">Teaching</a></li>
         <li><a href="#education" class="menu-link">Education</a></li>
+        <li><a href="assets/CV/Che_Cheng_CV.pdf" class="menu-link" target="_blank" rel="noopener noreferrer">CV</a></li>
       </ul>
       <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-controls="menu" aria-expanded="false">
         <span></span>
@@ -949,7 +879,7 @@
   <div class="page-shell">
     <aside class="sidebar" aria-label="Personal sidebar">
       <h1 class="sidebar-name">Che Cheng</h1>
-      <div class="sidebar-degree">MPhil Student</div>
+      <div class="sidebar-degree">M.Phil. Student</div>
       <div class="sidebar-affiliation">
         CUHK-Shenzhen
       </div>
@@ -1052,17 +982,6 @@
           </div>
         </section>
 
-        <section id="cv">
-          <h2>Curriculum Vitae</h2>
-          <div class="cv-panel">
-            <p>A two-page academic CV covering my research, education, teaching, selected projects, industry experience, and honors.</p>
-            <div class="cv-actions" aria-label="Curriculum vitae actions">
-              <a class="cv-button" href="assets/CV/Che_Cheng_CV.pdf" target="_blank" rel="noopener noreferrer">View CV</a>
-              <a class="cv-button secondary" href="assets/CV/Che_Cheng_CV.pdf" download="Che_Cheng_CV.pdf">Download PDF</a>
-            </div>
-          </div>
-        </section>
-
         <section id="projects">
           <h2>Selected Projects</h2>
           <div class="simple-project-list">
@@ -1112,7 +1031,7 @@
           <h2>Teaching &amp; Experience</h2>
           <h3 class="subsection-title">Teaching</h3>
           <div class="list-item">
-            <div class="list-item-title">Teaching Assistant</div>
+            <div class="list-item-title">Teaching Assistant (Leading TA)</div>
             <div class="list-item-meta">AIR5058: Embodied Artificial Intelligence</div>
             <div class="list-item-desc">The Chinese University of Hong Kong, Shenzhen · AY2026–2027, Term 1</div>
           </div>
